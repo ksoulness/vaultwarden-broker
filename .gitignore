@@ -1,0 +1,39 @@
+# ---- secrets and local runtime state: must never be committed ----
+.env
+*.env
+!*.env.example
+config.json
+!config.example.json
+allowlist.json
+!allowlist.example.json
+.private/
+state/
+secrets/
+*.db
+*.sqlite3
+*.log
+*.jsonl
+leaks.json
+bw-session*
+*.pem
+*.key
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# ---- editors / os ----
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ---- local scratch ----
+tmp/
+*.local

@@ -1,0 +1,25 @@
+{
+  "provider": "mock",
+  "allowlist": "allowlist.json",
+  "audit_log": "state/audit.jsonl",
+  "mock_vault": null,
+  "policy": {
+    "blocked_folder_ids": ["blocked-folder"],
+    "blocked_types": []
+  },
+  "audit": {
+    "burst_threshold": 20,
+    "burst_window_minutes": 15,
+    "webhook_url": null,
+    "webhook_cooldown_seconds": 900
+  },
+  "vaultwarden": {
+    "bw_path": "bw",
+    "sync_ttl_seconds": 30,
+    "organization_id": null
+  },
+  "run": {
+    "timeout_seconds": 60
+  },
+  "description": "Copy to config.json next to your allowlist and edit. provider: mock | vaultwarden_bw"
+}

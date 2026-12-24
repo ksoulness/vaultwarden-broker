@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "_comment": "Default deny: only the aliases listed here can be resolved. item_id is the vault item id.",
+  "entries": [
+    {
+      "alias": "api/demo-token",
+      "item_id": "mock-item-0001",
+      "tier": "read",
+      "allowed_fields": ["password", "token"],
+      "rotate_days": 90,
+      "last_rotated": "2026-01-01",
+      "note": "demo API token"
+    },
+    {
+      "alias": "db/demo-readonly",
+      "item_id": "mock-item-0002",
+      "tier": "read",
+      "allowed_fields": ["password"],
+      "rotate_days": 180,
+      "note": "demo read-only DB credential"
+    },
+    {
+      "alias": "ssh/demo-host",
+      "item_id": "mock-item-0003",
+      "tier": "sign",
+      "agent_only": true,
+      "note": "never exported in plaintext (in-memory SSH agent lands in v0.2)"
+    },
+    {
+      "alias": "card/demo-visa",
+      "item_id": "mock-item-0004",
+      "tier": "read",
+      "note": "refused: item type 3 (card) is blocked in code"
+    },
+    {
+      "alias": "identity/demo-passport",
+      "item_id": "mock-item-0005",
+      "tier": "read",
+      "note": "refused: item type 4 (identity) is blocked in code"
+    },
+    {
+      "alias": "blocked/demo-secret",
+      "item_id": "mock-item-0006",
+      "tier": "read",
+      "note": "refused: item sits in a blocked folder"
+    }
+  ]
+}

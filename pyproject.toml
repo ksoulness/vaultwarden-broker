@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vaultwarden-broker"
+version = "0.1.0"
+description = "Zero-plaintext secret broker (CLI + MCP) for AI agents, backed by Vaultwarden / Bitwarden"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "ksoulness" }]
+keywords = [
+  "vaultwarden",
+  "bitwarden",
+  "mcp",
+  "model-context-protocol",
+  "ai-agents",
+  "secrets-management",
+  "zero-plaintext",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/ksoulness/vaultwarden-broker"
+Repository = "https://github.com/ksoulness/vaultwarden-broker"
+Issues = "https://github.com/ksoulness/vaultwarden-broker/issues"
+Changelog = "https://github.com/ksoulness/vaultwarden-broker/blob/main/CHANGELOG.md"
+
+[project.scripts]
+vb = "vaultbroker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

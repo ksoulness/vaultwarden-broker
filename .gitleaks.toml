@@ -1,0 +1,20 @@
+# gitleaks configuration for vaultwarden-broker.
+# Extends the upstream default ruleset and only allow-lists documented
+# placeholders used in docs/examples.
+title = "vaultwarden-broker gitleaks config"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "documented placeholders only (REPLACE_WITH_*, vault://alias, example.com)"
+regexes = [
+  '''REPLACE_WITH_[A-Za-z0-9_]+''',
+  '''vault://[a-z0-9._/-]+''',
+  '''[a-z0-9-]+\.example\.com''',
+]
+paths = [
+  '''(^|/)docs/''',
+  '''(^|/)examples/''',
+  '''^README.*\.md$''',
+]

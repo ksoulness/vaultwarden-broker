@@ -1,0 +1,13 @@
+.git
+.github
+.venv
+__pycache__
+*.pyc
+dist
+build
+*.egg-info
+state
+.private
+*.env
+!*.env.example
+leaks.json

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "_comment": "@random:N generates a fresh N-byte URL-safe token at load time, so this file holds no real secret.",
+  "folders": [
+    {"id": "folder-demo", "name": "demo"},
+    {"id": "blocked-folder", "name": "blocked"}
+  ],
+  "items": [
+    {
+      "id": "mock-item-0001",
+      "name": "api/demo-token",
+      "type": 1,
+      "folder_id": "folder-demo",
+      "username": "demo-api",
+      "fields": {
+        "password": "@random:32",
+        "token": "@random:24"
+      }
+    },
+    {
+      "id": "mock-item-0002",
+      "name": "db/demo-readonly",
+      "type": 1,
+      "folder_id": "folder-demo",
+      "username": "demo_ro",
+      "fields": {"password": "@random:30"}
+    },
+    {
+      "id": "mock-item-0003",
+      "name": "ssh/demo-host",
+      "type": 5,
+      "folder_id": "folder-demo",
+      "username": "demo",
+      "fields": {
+        "private_key": "@random:64",
+        "public_key": "ssh-ed25519 DEMO-NOT-A-REAL-KEY demo@example.com"
+      }
+    },
+    {
+      "id": "mock-item-0004",
+      "name": "card/demo-visa",
+      "type": 3,
+      "folder_id": "folder-demo",
+      "username": "",
+      "fields": {"number": "@random:16"}
+    },
+    {
+      "id": "mock-item-0005",
+      "name": "identity/demo-passport",
+      "type": 4,
+      "folder_id": "folder-demo",
+      "username": "demo",
+      "fields": {"passport_number": "@random:12"}
+    },
+    {
+      "id": "mock-item-0006",
+      "name": "blocked/demo-secret",
+      "type": 1,
+      "folder_id": "blocked-folder",
+      "username": "demo",
+      "fields": {"password": "@random:24"}
+    }
+  ]
+}

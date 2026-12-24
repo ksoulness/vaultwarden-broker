@@ -1,0 +1,19 @@
+# 30 second mock demo:
+#   docker compose -f docker/compose.demo.yml up --build --abort-on-container-exit
+#
+# It runs entirely on the built-in mock vault: no config file, no credentials,
+# no network, read-only root filesystem.
+services:
+  demo:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: vaultwarden-broker:0.1.0-demo
+    command: ["demo"]
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
